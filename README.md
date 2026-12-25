@@ -292,6 +292,78 @@ data class SoftwareEngineer(
         <code>Hardware IoT</code>
       </td>
     </tr>
+    <tr>
+      <td>
+        <b>🧾 FactorPlus</b><br/>
+        <img src="https://img.shields.io/badge/Store-Cafe_Bazaar-10B981?style=flat-square" />
+      </td>
+      <td>
+        Offline professional invoice & PDF generator featuring <b>5 templates</b> (incl. 80mm thermal POS), <b>6 brand themes</b>, live preview, and customer/catalog manager.
+      </td>
+      <td>
+        <a href="https://cafebazaar.ir/app/amin.application.factorplus">📱 Cafe Bazaar</a>
+      </td>
+    </tr>
+    <tr>
+      <td>
+        <b>🗓️ Shiftino</b><br/>
+        <img src="https://img.shields.io/badge/Status-100%25_Offline-175CD3?style=flat-square" />
+      </td>
+      <td>
+        Smart shift calendar for nurses & shift workers: recurring patterns (12-24 / 24-48), Jalali calendar, overtime & night pay estimator, dual comparison, and countdown widget.
+      </td>
+      <td>
+        <code>Private Repo</code>
+      </td>
+    </tr>
+    <tr>
+      <td>
+        <b>🍲 ChiBepazam</b><br/>
+        <img src="https://img.shields.io/badge/Status-100%25_Offline-386641?style=flat-square" />
+      </td>
+      <td>
+        Offline cooking & fridge assistant suggesting Persian and quick dishes from available ingredients, readiness score, missing items, and weekly meal planning.
+      </td>
+      <td>
+        <code>Private Repo</code>
+      </td>
+    </tr>
+    <tr>
+      <td>
+        <b>🏫 ClassBan</b><br/>
+        <img src="https://img.shields.io/badge/Status-100%25_Offline-4338CA?style=flat-square" />
+      </td>
+      <td>
+        Digital teacher gradebook with multi-class attendance, numeric (0–20) & descriptive grading, random quiz picker, and offline reports.
+      </td>
+      <td>
+        <code>Private Repo</code>
+      </td>
+    </tr>
+    <tr>
+      <td>
+        <b>📦 Anbarak</b><br/>
+        <img src="https://img.shields.io/badge/Status-100%25_Offline-115E59?style=flat-square" />
+      </td>
+      <td>
+        Multi-warehouse SKU inventory tracker with low-stock & expiry alerts, fast counting, and total valuation—companion app to FactorPlus.
+      </td>
+      <td>
+        <code>Private Repo</code>
+      </td>
+    </tr>
+    <tr>
+      <td>
+        <b>🧰 Utility, Wellness & Language Suite (9 Apps)</b><br/>
+        <img src="https://img.shields.io/badge/Stores-Bazaar_%26_Myket-7C3AED?style=flat-square" />
+      </td>
+      <td>
+        <b>SmartKit</b>, <b>FitPulse</b>, <b>NafasFocus</b>, <b>HealthVault</b>, <b>SecondBrain</b>, <b>KhodroYar</b>, <b>Essential 504</b>, <b>English Idioms</b>, and <b>Phrasal Verbs</b> — built with Kotlin, Jetpack Compose, Morabba typography, Leitner SRS, TTS, sensors, widgets, and ProGuard R8.
+      </td>
+      <td>
+        <code>Bazaar &amp; Myket</code>
+      </td>
+    </tr>
   </tbody>
 </table>
 
@@ -387,6 +459,12 @@ data class SoftwareEngineer(
 6. **💰 اپلیکیشن مالی مانی‌فلو (MoneyFlow):** مدیریت مالی مدرن با Material 3، ویجت‌های تعاملی هوم‌اسکرین با Google Glance و قفل بیومتریک.
 7. **🎬 فشرده‌ساز ویدیو سخت‌افزاری:** ترنسکود سریع ویدیو در پس‌زمینه با AndroidX Media3 Transformer گوگل بدون افت کیفیت ملموس.
 8. **🚗 تله‌متری و کنترل خودرو (IoT):** پایش بلادرنگ خودرو از طریق پروتکل MQTT، سرور ابری، Node.js و بردهای Arduino/ESP32.
+9. **🧾 فاکتورپلاس (FactorPlus):** فاکتورساز آفلاین با ۵ قالب چاپی (شامل رسید حرارتی ۸۰ میلی‌متری)، ۶ رنگ برند، پیش‌نمایش زنده و خروجی PDF.
+10. **🗓️ شیفتینو (Shiftino):** تقویم هوشمند شیفت کاری، الگوهای ۱۲-۲۴ و ۲۴-۴۸، محاسبه اضافه‌کاری/شب‌کاری/جمعه‌کاری، مقایسه دو نفر و ویجت شمارش معکوس.
+11. **🍲 چی‌بپزم (ChiBepazam):** دستیار آشپزی و یخچال آفلاین با پیشنهاد غذا بر اساس مواد موجود و برنامه غذایی هفتگی.
+12. **🏫 کلاس‌بان (ClassBan):** دفتر کلاسی دیجیتال معلمان با حضور و غیاب سریع، نمرات عددی و توصیفی و قرعه‌کشی پرسش کلاسی.
+13. **📦 انبارک (Anbarak):** مدیریت موجودی کالا، چندانباره، کد SKU، هشدار کمبود و تاریخ انقضا و ارزش کل انبار.
+14. **🧰 مجموعه ۹ اپ ابزار، سلامت و آموزش زبان:** اسمارت‌کیت، فیت‌پالس، نفس‌فوکس، هلث‌والت، سکندبرین، خودرویار، ۵۰۴ واژه ضروری، اصطلاحات انگلیسی و افعال عبارتی.
 
 </div>
 </details>
