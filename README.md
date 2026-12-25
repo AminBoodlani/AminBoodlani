@@ -364,6 +364,30 @@ data class SoftwareEngineer(
         <code>Bazaar &amp; Myket</code>
       </td>
     </tr>
+    <tr>
+      <td>
+        <b>✨ Luxury Lifestyle Suite (4 Apps)</b><br/>
+        <img src="https://img.shields.io/badge/Store-Cafe_Bazaar-D6B77A?style=flat-square" />
+      </td>
+      <td>
+        <b>TanChin</b> (wardrobe &amp; outfit stylist), <b>ShahMohre</b> (chess tactics &amp; horology dial), <b>BargAra</b> (houseplant care &amp; troubleshooting), and <b>Kharjino</b> (personal budgeting &amp; envelopes).
+      </td>
+      <td>
+        <code>Cafe Bazaar</code>
+      </td>
+    </tr>
+    <tr>
+      <td>
+        <b>🌍 Offline Language Suite (4 Apps, 875+ Items)</b><br/>
+        <img src="https://img.shields.io/badge/Store-Cafe_Bazaar-283A63?style=flat-square" />
+      </td>
+      <td>
+        <b>Colloca</b> (225 collocations), <b>ShadowTape</b> (220 shadowing lines / 22 episodes), <b>Rootlab</b> (210 roots / 630+ words), and <b>SpeakPass</b> (220 travel/life phrases in formal &amp; casual registers) — all with offline TTS, search &amp; persistent progress.
+      </td>
+      <td>
+        <code>Cafe Bazaar</code>
+      </td>
+    </tr>
   </tbody>
 </table>
 
@@ -465,6 +489,8 @@ data class SoftwareEngineer(
 12. **🏫 کلاس‌بان (ClassBan):** دفتر کلاسی دیجیتال معلمان با حضور و غیاب سریع، نمرات عددی و توصیفی و قرعه‌کشی پرسش کلاسی.
 13. **📦 انبارک (Anbarak):** مدیریت موجودی کالا، چندانباره، کد SKU، هشدار کمبود و تاریخ انقضا و ارزش کل انبار.
 14. **🧰 مجموعه ۹ اپ ابزار، سلامت و آموزش زبان:** اسمارت‌کیت، فیت‌پالس، نفس‌فوکس، هلث‌والت، سکندبرین، خودرویار، ۵۰۴ واژه ضروری، اصطلاحات انگلیسی و افعال عبارتی.
+15. **✨ مجموعه ۴ اپ لوکس سبک زندگی:** تن‌چین (کمد لباس)، شاه‌مهره (معمای شطرنج)، برگ‌آرا (مراقبت از گیاهان) و خرجینو (مدیریت هزینه و بودجه).
+16. **🌍 مجموعه ۴ اپ جدید آموزش زبان (هر کدام ۲۱۰ تا ۲۲۵+ داده آفلاین):** هم‌واژه (Colloca)، هم‌صدا (ShadowTape)، ریشه‌دان (Rootlab) و حرف‌راه (SpeakPass) مجهز به تلفظ صوتی (TTS) و جست‌وجوی فوری.
 
 </div>
 </details>
